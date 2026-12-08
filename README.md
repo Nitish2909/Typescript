@@ -1,5 +1,6 @@
 # 1. Some Important Commands:
 
+```bash
 # To install typescript : 
 npm i -g typescript
 
@@ -35,7 +36,7 @@ npm i -D @types/library
 # To work with nodemon we need to install ts-node
 npm i -D ts-node
 
-
+```
 
 # 2. Type Annotations and Inference:
 
